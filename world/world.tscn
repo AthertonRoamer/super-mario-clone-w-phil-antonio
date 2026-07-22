@@ -1,0 +1,22 @@
+[gd_scene format=4 uid="uid://drfgi0rolys7l"]
+
+[ext_resource type="Texture2D" uid="uid://bffalmomdnkio" path="res://icon.svg" id="1_6xmxd"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
+texture = ExtResource("1_6xmxd")
+0:0/size_in_atlas = Vector2i(8, 8)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+
+[sub_resource type="TileSet" id="TileSet_pefxb"]
+tile_size = Vector2i(128, 128)
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
+sources/0 = SubResource("TileSetAtlasSource_tcf2h")
+
+[node name="World" type="Node2D" unique_id=517744331]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1529893534]
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray("AAAAAAcAAAAAAAAAAAABAAcAAAAAAAAAAAACAAcAAAAAAAAAAAADAAcAAAAAAAAAAAAEAAcAAAAAAAAAAAAFAAcAAAAAAAAAAAAGAAcAAAAAAAAAAAAHAAcAAAAAAAAAAAAIAAcAAAAAAAAAAAAJAAcAAAAAAAAAAAAKAAcAAAAAAAAAAAALAAcAAAAAAAAAAAAMAAcAAAAAAAAAAAANAAcAAAAAAAAAAAAOAAcAAAAAAAAAAAAPAAcAAAAAAAAAAAAQAAcAAAAAAAAAAAARAAcAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_pefxb")
