@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://du7svy5h400ru"]
+
+[ext_resource type="Texture2D" uid="uid://bffalmomdnkio" path="res://icon.svg" id="1_2mvqj"]
+[ext_resource type="Script" uid="uid://baidujc07cbpx" path="res://enemy/enemy.gd" id="1_ppra6"]
+[ext_resource type="Shape2D" uid="uid://lh66avr3nfal" path="res://enemy/enemy_collision_shape.tres" id="3_p200p"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1761329108]
+script = ExtResource("1_ppra6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2041843157]
+modulate = Color(0.49618632, 0.03555983, 0.07870575, 1)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_2mvqj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=101167511]
+position = Vector2(0.5, -1)
+shape = ExtResource("3_p200p")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=846154274]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=201557112]
+shape = ExtResource("3_p200p")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=211390710]
+position = Vector2(-35, 0)
+
+[node name="RayCast2D2" type="RayCast2D" parent="." unique_id=28528945]
+position = Vector2(36, 0)
